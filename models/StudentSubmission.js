@@ -17,6 +17,9 @@ const submissionSchema = new mongoose.Schema({
     type: Date,
     default: Date.now,
   },
+  mark: {
+    type: Number,
+  },
   userID: {
     type: String,
     required: true,
